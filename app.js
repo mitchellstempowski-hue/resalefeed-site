@@ -140,13 +140,18 @@
         if (btn) { btn.textContent = "You're on the list"; burstFromElement(btn, true); }
         form.querySelectorAll("input,select").forEach(function (f) { f.disabled = true; });
       }
+      function fail() {
+        if (btn) { btn.disabled = false; btn.textContent = "Try again"; }
+        if (success) { success.textContent = "That didn't go through — check your email address and try again."; success.classList.add("show"); }
+      }
       fetch(form.action, {
         method: "POST",
         body: new FormData(form),
         headers: { "Accept": "application/json" }
-      }).then(celebrate).catch(celebrate);
-      /* Placeholder endpoint will not confirm — the success state fires either
-         way so the flow is testable end-to-end before the real form ID lands. */
+      }).then(function (res) { if (res.ok) { celebrate(); } else { fail(); } }).catch(fail);
+      /* Success state fires ONLY on a confirmed OK response from the live
+         Formspree endpoint (fixed 2026-11-26 after production QA flagged the
+         placeholder-era celebrate-on-failure behavior). */
     });
   });
 
