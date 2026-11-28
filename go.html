@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ResaleFeed — Brand Deals Up To 90% Under Retail, In Your Size</title>
+<meta name="description" content="Saw the sign? This is the feed. Hand-curated resale deals from Vinted, Depop, eBay, Poshmark and Grailed — every deal verified against its real retail price, matched to your sizes and brands. Free to join.">
+<link rel="canonical" href="https://resalefeed.com/go">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ResaleFeed">
+<meta property="og:title" content="ResaleFeed — Brand Deals, Way Under Retail">
+<meta property="og:description" content="Hand-curated underpriced resale deals, verified against retail, matched to your size. Free to join.">
+<meta property="og:url" content="https://resalefeed.com/go">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="/">Resale<span>Feed</span></a>
+    <nav>
+      <a href="/#feed">Today's Feed</a>
+      <a href="premium.html">Premium</a>
+      <a class="btn small" href="#join">Get Free Alerts</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="kicker">You saw the sign. This is the feed.</p>
+    <h1>Brand deals up to <em>90%+ under retail</em> — in your size, before they're gone.</h1>
+    <p class="sub">Every morning we hand-check the best underpriced listings on Vinted, Depop, eBay, Poshmark and Grailed, verify each one against its real retail price, and send the ones in <strong>your</strong> sizes and brands. The best ones sell in hours — that's the whole point of the feed.</p>
+    <ul class="hero-points">
+      <li>✓ Every deal checked against real retail</li>
+      <li>✓ Matched to your sizes &amp; favorite brands</li>
+      <li>✓ Free to join — one curated email a day, max</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" style="padding-top:8px">
+  <div class="wrap">
+   <div class="form-card" id="join">
+    <h2>Get the free feed</h2>
+    <p>Tell us your sizes and brands. Your first size-matched feed is on its way as soon as you confirm your email.</p>
+    <form class="signup" action="https://formspree.io/f/mgakqded" method="POST">
+      <input type="hidden" name="source" value="blip_billboard">
+      <input type="hidden" name="landing" value="go">
+      <label class="flabel" for="email">Email</label>
+      <input type="email" id="email" name="email" required autocomplete="email" placeholder="you@example.com">
+      <div class="size-row">
+        <div>
+          <label class="flabel" for="top-size">Top size</label>
+          <select id="top-size" name="top_size" required>
+            <option value="">Select…</option>
+            <option>XS</option><option>S</option><option>M</option>
+            <option>L</option><option>XL</option><option>XXL</option>
+          </select>
+        </div>
+        <div>
+          <label class="flabel" for="bottom-size">Bottom size</label>
+          <select id="bottom-size" name="bottom_size" required>
+            <option value="">Select…</option>
+            <option>XS</option><option>S</option><option>M</option>
+            <option>L</option><option>XL</option><option>XXL</option>
+            <option>W28</option><option>W30</option><option>W32</option>
+            <option>W34</option><option>W36</option><option>W38</option>
+          </select>
+        </div>
+      </div>
+      <span class="flabel" id="brands-label">Favorite brands</span>
+      <div class="brands" role="group" aria-labelledby="brands-label">
+        <label><input type="checkbox" name="brands" value="Express"> Express</label>
+        <label><input type="checkbox" name="brands" value="Banana Republic"> Banana Republic</label>
+        <label><input type="checkbox" name="brands" value="Lululemon"> Lululemon</label>
+        <label><input type="checkbox" name="brands" value="Michael Kors"> Michael Kors</label>
+        <label><input type="checkbox" name="brands" value="J.Crew"> J.Crew</label>
+        <label><input type="checkbox" name="brands" value="Abercrombie & Fitch"> Abercrombie &amp; Fitch</label>
+        <label><input type="checkbox" name="brands" value="Hollister"> Hollister</label>
+        <label><input type="checkbox" name="brands" value="Tommy Hilfiger"> Tommy Hilfiger</label>
+      </div>
+      <p style="margin-top:18px"><button class="btn block" type="submit">Join free — send my deals</button></p>
+      <div class="form-success" role="status">You're in. Your first size-matched feed is on its way — check your inbox to confirm. Want these the second they drop instead of tomorrow? <a href="premium.html">See Premium</a>.</div>
+      <p class="form-note">No spam, no selling your data. One curated email per day, max.</p>
+    </form>
+   </div>
+    <p style="margin-top:22px"><a class="btn ghost block" href="/#feed">Or browse today's feed first →</a></p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2>Free is delayed. Premium isn't.</h2>
+    <p class="lede">The free feed shows deals the day after they drop. Premium members ($7/mo) see every deal the second it publishes, with instant alerts matched to their sizes and brands — while the deals are still buyable.</p>
+    <p style="margin-top:14px"><a class="btn block" href="premium.html">See Premium — $7/mo</a></p>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>ResaleFeed</h4>
+        <p>Hand-curated resale deals from Vinted, Depop, eBay, Poshmark and Grailed — verified against real retail, matched to your size.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="/#feed">Today's Feed</a>
+        <a href="brands.html">Brand Deals</a>
+        <a href="premium.html">Premium — $7/mo</a>
+        <a href="#join">Free Signup</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="mailto:mitchell@msecomllc.com">mitchell@msecomllc.com</a>
+        <a href="tel:+15862039434">+1 (586) 203-9434</a>
+        <p style="margin-top:6px">MS ECOM LLC<br>Troy, MI</p>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>© 2026 MS ECOM LLC · ResaleFeed</span>
+      <span>Deal prices and availability change fast — the listing platform's price at checkout is final.</span>
+      <span>Some links are affiliate links — when you buy through them, ResaleFeed may earn a commission at no cost to you.</span>
+    </div>
+  </div>
+</footer>
+<script src="app.js?v=2"></script>
+</body>
+</html>
