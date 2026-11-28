@@ -160,3 +160,6 @@ footer.site{border-top:1px solid var(--line);padding:40px 0 48px;margin-top:20px
   .filters select{flex:1 1 100%}
 }
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* Fix 2026-11-27: .nav-links a color was overriding .btn ink color (low-contrast header pill) */
+.nav-links a.btn{color:var(--accent-ink)}
+.nav-links a.btn.ghost{color:var(--text)}
